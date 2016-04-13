@@ -19,5 +19,5 @@ class TestStringInst{
 		System.out.println(objSt2);
 	}
 }
-[^1]これは注釈です[^1]
+[yahooへのリンク](http://yahoo.co.jp)
 ```
