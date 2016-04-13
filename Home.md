@@ -18,5 +18,5 @@ class TestStringInst{
 		System.out.println(objSt2);
 	}
 }
-[yahooへのリンク](http://yahoo.co.jp)
 ```
+[yahooへのリンク](http://yahoo.co.jp)
