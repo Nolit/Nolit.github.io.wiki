@@ -6,3 +6,10 @@ Welcome to the Nolit.github.io wiki!
 
 *イタリック*
 **太字**
+
+<dl>
+  <dt>リンゴ</dt>
+  <dd>赤いフルーツ</dd>
+  <dt>オレンジ</dt>
+  <dd>橙色のフルーツ</dd>
+</dl>
