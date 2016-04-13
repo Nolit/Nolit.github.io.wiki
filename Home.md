@@ -24,4 +24,4 @@ class TestStringInst{
 ###調べたい事
 * XML
 * XHTML
-*GitHub.io PagesとWikiの使い分け方
+* GitHub.io PagesとWikiの使い分け方
