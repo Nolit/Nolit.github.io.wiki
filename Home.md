@@ -6,8 +6,7 @@
   <dd>ユーザ名.github.ioレポジトリ作成後index.html作成→ユーザ名.github.ioにアクセスで参照</dd>
 　<dt>GitHub Wiki</dt>
   <dd>MarkDownで書ける！</dd>
-  <dd>ハイライト機能が良い！/dd>
-　<dd>調べたりした事はここに張り付けておこう(´・ω・`)</dd>
+  <dd>ハイライト機能が良い！↓↓</dd>
 </dl>
 
 ```java
