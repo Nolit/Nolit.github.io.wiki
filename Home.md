@@ -1,14 +1,13 @@
 #授業内容
-<dl>
-  <dt>GitHub Education</dt>
-  <dd>学生ならGitHubの一部の機能を無料で使える</dd>
-  <dt>GitHub.io Pages</dt>
-  <dd>ユーザ名.github.ioレポジトリ作成後index.html作成→ユーザ名.github.ioにアクセスで参照</dd>
-　<dt>GitHub Wiki</dt>
-  <dd>MarkDownで書ける！</dd>
-  <dd>ハイライト機能が良い！↓↓</dd>
-</dl>
 
+###GitHub Education
+学生ならGitHubの一部の機能を無料で使える
+###GitHub.io Pages
+ユーザ名.github.ioレポジトリ作成後index.html作成→ユーザ名.github.ioにアクセスで参照
+###GitHub Wiki
+MarkDownで書ける！
+###MarkDown
+* ハイライト機能
 ```java
 class TestStringInst{
 	public static void main(String args[]){
@@ -19,4 +18,9 @@ class TestStringInst{
 	}
 }
 ```
-[yahooへのリンク](http://yahoo.co.jp)
+* リンク機能
+ - [yahooへのリンク](http://yahoo.co.jp)
+
+###調べたい事
+* XML
+* XHTML
