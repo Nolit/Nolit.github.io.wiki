@@ -46,7 +46,7 @@ Controllerクラスのvalidate()がここで呼び出されてる
 バリデーションの内容がここで定義されてる  
 デフォルトではloginUsername()が返す'username'と'password'にrequiredがかかる  
 loginUsername()はusernameプロパティがあるかどうか調べて無かったらusernameを返す
-######validateメソッド
+#####validateメソッド
 実装はValidatesRequestsトレイトにある  
 実際にはRequestとバリデーションの連想配列からValidatorインスタンスを作成してfailesを呼び出してる  
 検証に引っかかるならValidationExceptionをthrowする  
